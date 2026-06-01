@@ -1,0 +1,13 @@
+# Overnight Build — Error Log
+
+Per Rule 2 of the build mandate: when an isolated component fails repeatedly,
+the failure is captured here with the failing component, root-cause summary,
+and the action taken (commented-out, stubbed, deferred). Reviewed in the
+morning before resuming.
+
+Format:
+  [ISO-8601 timestamp] component=<path>  action=<skipped|stubbed|deferred>
+  cause: <one-line summary>
+  detail: <optional multi-line detail>
+
+---
