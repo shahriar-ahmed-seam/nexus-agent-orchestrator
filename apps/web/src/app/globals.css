@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: theme(colors.bg.base);
+  color: theme(colors.fg.DEFAULT);
+  font-family: theme(fontFamily.sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+*:focus-visible {
+  outline: 2px solid theme(colors.accent.DEFAULT);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: theme(colors.accent.DEFAULT);
+  color: #0b0d12;
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: theme(colors.border.DEFAULT) transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: theme(colors.border.DEFAULT);
+    border-radius: 4px;
+  }
+}
