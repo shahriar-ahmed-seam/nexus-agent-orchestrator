@@ -18,7 +18,7 @@ export function TopBar({ title, actions }: TopBarProps) {
   const run = useRunStream();
 
   const tone =
-    run.status === "running" || run.status === "streaming"
+    run.status === "running"
       ? "accent"
       : run.status === "completed"
         ? "ok"

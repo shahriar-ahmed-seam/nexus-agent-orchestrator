@@ -19,7 +19,7 @@ export function RunDetailPanel() {
                 ? "ok"
                 : run.status === "failed"
                   ? "err"
-                  : run.status === "running" || run.status === "streaming"
+                  : run.status === "running"
                     ? "accent"
                     : "neutral"
             }

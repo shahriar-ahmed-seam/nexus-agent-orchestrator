@@ -3,7 +3,6 @@
 import * as React from "react";
 import { Upload } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
 import { Badge, Input, Label } from "@/components/ui/form";
 import { api } from "@/lib/api-client";
 import { formatBytes, formatRelative } from "@/lib/format";
@@ -59,18 +58,20 @@ export default function DocumentsPage() {
               placeholder="Defaults to filename"
             />
             <div className="flex items-center gap-3">
-              <Button asChild={false} disabled={busy}>
-                <label className="cursor-pointer">
-                  <Upload className="h-4 w-4" />
-                  {busy ? "Uploading…" : "Upload PDF"}
-                  <input
-                    type="file"
-                    accept="application/pdf"
-                    onChange={onUpload}
-                    className="hidden"
-                  />
-                </label>
-              </Button>
+              <label
+                className="inline-flex h-9 cursor-pointer items-center gap-2 rounded-md bg-accent-strong px-4 text-sm font-medium text-white shadow-floating hover:bg-accent disabled:opacity-50"
+                aria-disabled={busy}
+              >
+                <Upload className="h-4 w-4" />
+                {busy ? "Uploading…" : "Upload PDF"}
+                <input
+                  type="file"
+                  accept="application/pdf"
+                  onChange={onUpload}
+                  disabled={busy}
+                  className="hidden"
+                />
+              </label>
               {error && <span className="text-xs text-err">{error}</span>}
             </div>
           </CardContent>
