@@ -1,5 +1,4 @@
-"""In-process asyncio pub/sub for streaming run events to WS subscribers."""
+"""In-process asyncio pub/sub. Import directly:
 
-from .bus import EventBus, get_event_bus
-
-__all__ = ["EventBus", "get_event_bus"]
+    from nexus.events.bus import EventBus, get_event_bus
+"""

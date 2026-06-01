@@ -1,7 +1,7 @@
-"""RAG: PDF ingest, chunking, embedding, retrieval."""
+"""RAG package. Import submodules directly, e.g.::
 
-from .chunker import chunk_text
-from .embedder import Embedder, get_embedder
-from .ingest import PdfIngestor
-
-__all__ = ["Embedder", "PdfIngestor", "chunk_text", "get_embedder"]
+    from nexus.rag.chunker import chunk_text
+    from nexus.rag.embedder import get_embedder
+    from nexus.rag.ingest import PdfIngestor
+    from nexus.rag.retriever import Retriever
+"""
