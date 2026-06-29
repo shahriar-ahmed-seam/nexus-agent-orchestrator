@@ -45,8 +45,6 @@ pgdata/
 
 # --- Generated artifacts ---
 apps/api/openapi.json
-packages/shared-types/dist/
 
-# --- Runtime logs (overnight_error_log.txt is intentionally tracked) ---
+# --- Runtime logs ---
 *.log
-!overnight_error_log.txt
