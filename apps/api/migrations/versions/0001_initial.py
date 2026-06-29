@@ -27,17 +27,20 @@ def upgrade() -> None:
     run_status = postgresql.ENUM(
         "pending", "running", "completed", "failed", "cancelled",
         name="run_status",
+        create_type=False,
     )
     run_status.create(op.get_bind(), checkfirst=True)
 
     node_status = postgresql.ENUM(
         "idle", "running", "streaming", "completed", "failed",
         name="node_status",
+        create_type=False,
     )
     node_status.create(op.get_bind(), checkfirst=True)
 
     message_role = postgresql.ENUM(
-        "system", "user", "assistant", "tool", name="message_role"
+        "system", "user", "assistant", "tool", name="message_role",
+        create_type=False,
     )
     message_role.create(op.get_bind(), checkfirst=True)
 
