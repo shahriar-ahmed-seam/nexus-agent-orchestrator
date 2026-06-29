@@ -32,7 +32,7 @@ class Document(Base, TimestampMixin):
     created_at: Mapped[datetime]
     updated_at: Mapped[datetime]
 
-    chunks: Mapped[list["DocumentChunk"]] = relationship(
+    chunks: Mapped[list[DocumentChunk]] = relationship(
         back_populates="document", cascade="all, delete-orphan"
     )
 

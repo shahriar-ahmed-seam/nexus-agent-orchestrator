@@ -12,8 +12,8 @@ from alembic import context
 from sqlalchemy import engine_from_config, pool
 
 from nexus.core.config import get_settings
-from nexus.db.base import Base
 from nexus.db import models  # noqa: F401  (imports register tables)
+from nexus.db.base import Base
 
 config = context.config
 

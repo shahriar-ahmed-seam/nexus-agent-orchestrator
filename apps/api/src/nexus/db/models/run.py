@@ -50,7 +50,7 @@ class AgentRun(Base, TimestampMixin):
     created_at: Mapped[datetime]
     updated_at: Mapped[datetime]
 
-    nodes: Mapped[list["RunNodeState"]] = relationship(
+    nodes: Mapped[list[RunNodeState]] = relationship(
         back_populates="run", cascade="all, delete-orphan", lazy="selectin"
     )
 
